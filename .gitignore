@@ -1,0 +1,53 @@
+# Local .terraform directories
+# This directory contains provider binaries and module code (it is rebuilt by 'terraform init')
+**/.terraform/*
+
+# .tfstate files
+# WARNING: These files contain your infrastructure's private data.
+# They should NEVER be uploaded to GitHub. Use a remote backend (like S3) instead.
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files
+# These files are often used to pass sensitive variables (secrets, keys, etc.)
+*.tfvars
+*.tfvars.json
+
+# SSH keys (ignore private & public keys)
+terra-key-ec2
+terra-key-ec2.pub
+
+# Any .pem or key files
+*.pem
+*.key
+
+# Ignore override files as they are usually for local testing
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Terraform lock file
+# Note: Some teams prefer to commit this to ensure everyone uses the same provider versions.
+# If you want to force version consistency, comment out the line below.
+.terraform.lock.hcl
+
+# Ignore plan files (output of 'terraform plan -out=tfplan')
+*tfplan*
+
+# Ignore Mac and Windows system files
+.DS_Store
+Thumbs.db
+
+# Kubeconfig files
+# Prevent accidental upload of your cluster access credentials
+kubeconfig_*
+*kube-config.yaml
